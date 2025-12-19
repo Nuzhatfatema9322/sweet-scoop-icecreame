@@ -88,7 +88,7 @@ const HeroSection = () => {
             >
               <p className="text-base md:text-lg font-semibold flex items-center gap-2">
                 <span className="text-xl">🍃</span> 
-                <span className="text-gradient-warm">100% Natural</span>
+                <span className="text-gradient-warm">50% Natural</span>
               </p>
             </motion.div>
           </motion.div>
